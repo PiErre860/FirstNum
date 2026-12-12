@@ -7,10 +7,13 @@ else
    sudo cp -a "./first104-20260416" "/usr/bin/first"
 fi
 if [ ! -f "/usr/bin/firstnum" ]; then
-   sudo cp -a "./firstnum109a-20260319" "/usr/bin/firstnum"
+   sudo cp -a "./firstnum109b-20261211" "/usr/bin/firstnum"
 else
    sudo rm "/usr/bin/firstnum"
-   sudo cp -a "./firstnum109a-20260319" "/usr/bin/firstnum"
+   sudo cp -a "./firstnum109b-20261211" "/usr/bin/firstnum"
+fi
+if [ -f "/usr/bin/first" ]; then
+   sudo chown root:root "/usr/bin/first"
 fi
 if [ -f "/usr/bin/firstnum" ]; then
    sudo chown root:root "/usr/bin/firstnum"
@@ -20,3 +23,4 @@ if [ -e "$HOME/.fnl" ]; then
 fi
 cp -r -a "./.fnl" $HOME/
 echo "Installazione completata."
+echo "Chiudere il terminale per uscire."
