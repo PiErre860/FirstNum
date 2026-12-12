@@ -104,6 +104,9 @@ firstnum, firstnum109a-20260319, first and first104-20260416 (executable),
 firstnum109a-20260319.c, firstnum109a-20260319 (copia).c, first104-20260416.c
 and first104-20260416 (copia).c (sources).
 
+NOTE: updated versions may also be available; in such cases, it is advisable
+to install the most recent version.
+
 To accurately display them adequately prepare gedit(for GNOME) or whatever else
 text editor, for example Kate (per KDE) to the view of C source.
 
