@@ -109,6 +109,9 @@ firstnum, firstnum109a-20260319, first e first104-20260416 (eseguibili),
 firstnum109a-20260319.c, firstnum109a-20260319 (copia).c, first104-20260416.c
 e first104-20260416 (copia).c (sorgenti).
 
+NOTA: possono anche essere presenti eventuali versioni aggiornate, in tale
+caso è opportuno provvedere ad installare la versione più recente.
+
 Per visualizzare correttamente predisporre adeguatamente gedit (per GNOME)
 o qualsiasi altro text editor, ad esempio Kate (per KDE) alla visualizzazione
 dei sorgenti in C.
@@ -125,5 +128,3 @@ ziazione del margine destro e della riga corrente.
 Vedere le impostazioni dei rispettivi editor per attivarne le voci se possibile.
 
 Tutto qui. Grazie.
-
-
